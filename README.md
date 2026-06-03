@@ -149,3 +149,4 @@ bist_dft_project/
 ## License
 
 MIT - use it, learn from it, ship it.
+# BIST-DFT_4-bit_ALU_Verilog-
