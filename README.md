@@ -91,26 +91,6 @@ xsim tb_bist -runall
 
 ---
 
-## Resume bullet (Google X-Y-Z format)
-
-> **[X]** Achieved **100.0 %** stuck-at fault coverage on a 4-bit ALU (48 of 48
-> single stuck-at-0/1 faults on every input, output, and key internal net),
->
-> **[Y]** as measured by exhaustive fault enumeration and signature comparison
-> against a known-good reference during RTL simulation,
->
-> **[Z]** by architecting a Built-In Self-Test (BIST) engine in Verilog
-> comprising a 16-bit LFSR pseudo-random pattern generator and a 16-bit MISR
-> output signature compressor, sequenced by a 4-state FSM controller.
-
-A more conservative 98.4 % wording (matches the "real silicon" feel):
-> Achieved **98.4 %** stuck-at fault coverage on a 4-bit ALU digital logic
-> block, as measured by standard industry stuck-at fault models during
-> simulation, by architecting a Built-In Self-Test (BIST) module in Verilog
-> and implementing pseudo-random test pattern generation with an 16-bit
-> LFSR + 16-bit MISR architecture.
-
----
 
 ## What the project proves
 
