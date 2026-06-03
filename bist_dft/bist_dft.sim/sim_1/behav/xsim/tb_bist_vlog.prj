@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../AMDDesignTools/vlsi/2025.2/Vivado/data/rsb/busdef" \
+"../../../../../rtl/alu_4bit.v" \
+"../../../../../rtl/bist_top.v" \
+"../../../../../rtl/lfsr.v" \
+"../../../../../rtl/misr.v" \
+"../../../../../sim/tb_bist.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

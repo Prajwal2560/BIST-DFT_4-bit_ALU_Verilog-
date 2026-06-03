@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_bist_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_bist" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="496,930 ps"></ZoomStartTime>
+      <ZoomEndTime time="496,934 ps"></ZoomEndTime>
+      <Cursor1Time time="496,932 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="308"></NameColumnWidth>
+      <ValueColumnWidth column_width="91"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="31" />
+   <wvobject fp_name="/tb_bist/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/bist_done" type="logic">
+      <obj_property name="ElementShortName">bist_done</obj_property>
+      <obj_property name="ObjectShortName">bist_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/bist_pass" type="logic">
+      <obj_property name="ElementShortName">bist_pass</obj_property>
+      <obj_property name="ObjectShortName">bist_pass</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/bist_fail" type="logic">
+      <obj_property name="ElementShortName">bist_fail</obj_property>
+      <obj_property name="ObjectShortName">bist_fail</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/signature" type="array">
+      <obj_property name="ElementShortName">signature[15:0]</obj_property>
+      <obj_property name="ObjectShortName">signature[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/lfsr_A" type="array">
+      <obj_property name="ElementShortName">lfsr_A[3:0]</obj_property>
+      <obj_property name="ObjectShortName">lfsr_A[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/lfsr_B" type="array">
+      <obj_property name="ElementShortName">lfsr_B[3:0]</obj_property>
+      <obj_property name="ObjectShortName">lfsr_B[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/alu_result" type="array">
+      <obj_property name="ElementShortName">alu_result[3:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_result[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/alu_carry" type="logic">
+      <obj_property name="ElementShortName">alu_carry</obj_property>
+      <obj_property name="ObjectShortName">alu_carry</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/alu_zero" type="logic">
+      <obj_property name="ElementShortName">alu_zero</obj_property>
+      <obj_property name="ObjectShortName">alu_zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/alu_neg" type="logic">
+      <obj_property name="ElementShortName">alu_neg</obj_property>
+      <obj_property name="ObjectShortName">alu_neg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/op_reg" type="array">
+      <obj_property name="ElementShortName">op_reg[1:0]</obj_property>
+      <obj_property name="ObjectShortName">op_reg[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/c0_dbg" type="logic">
+      <obj_property name="ElementShortName">c0_dbg</obj_property>
+      <obj_property name="ObjectShortName">c0_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/c1_dbg" type="logic">
+      <obj_property name="ElementShortName">c1_dbg</obj_property>
+      <obj_property name="ObjectShortName">c1_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/c2_dbg" type="logic">
+      <obj_property name="ElementShortName">c2_dbg</obj_property>
+      <obj_property name="ObjectShortName">c2_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/s0_add_dbg" type="logic">
+      <obj_property name="ElementShortName">s0_add_dbg</obj_property>
+      <obj_property name="ObjectShortName">s0_add_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/s1_add_dbg" type="logic">
+      <obj_property name="ElementShortName">s1_add_dbg</obj_property>
+      <obj_property name="ObjectShortName">s1_add_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/s2_add_dbg" type="logic">
+      <obj_property name="ElementShortName">s2_add_dbg</obj_property>
+      <obj_property name="ObjectShortName">s2_add_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/s3_add_dbg" type="logic">
+      <obj_property name="ElementShortName">s3_add_dbg</obj_property>
+      <obj_property name="ObjectShortName">s3_add_dbg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/golden_signature" type="array">
+      <obj_property name="ElementShortName">golden_signature[15:0]</obj_property>
+      <obj_property name="ObjectShortName">golden_signature[15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/last_signature" type="array">
+      <obj_property name="ElementShortName">last_signature[15:0]</obj_property>
+      <obj_property name="ObjectShortName">last_signature[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/total_faults" type="array">
+      <obj_property name="ElementShortName">total_faults[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total_faults[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/detected_faults" type="array">
+      <obj_property name="ElementShortName">detected_faults[31:0]</obj_property>
+      <obj_property name="ObjectShortName">detected_faults[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/untestable_faults" type="array">
+      <obj_property name="ElementShortName">untestable_faults[31:0]</obj_property>
+      <obj_property name="ObjectShortName">untestable_faults[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/node" type="array">
+      <obj_property name="ElementShortName">node[31:0]</obj_property>
+      <obj_property name="ObjectShortName">node[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/sa" type="array">
+      <obj_property name="ElementShortName">sa[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sa[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/detected" type="logic">
+      <obj_property name="ElementShortName">detected</obj_property>
+      <obj_property name="ObjectShortName">detected</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/error_in_inject" type="logic">
+      <obj_property name="ElementShortName">error_in_inject</obj_property>
+      <obj_property name="ObjectShortName">error_in_inject</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bist/pass" type="array">
+      <obj_property name="ElementShortName">pass[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pass[31:0]</obj_property>
+   </wvobject>
+</wave_config>

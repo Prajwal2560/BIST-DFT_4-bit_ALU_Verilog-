@@ -1,0 +1,102 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Jun  2 21:37:30 2026
+# Process ID         : 11044
+# Current directory  : C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log simulate.log -mode tcl -source {xsim.dir/tb_bist_behav/xsim_script.tcl}
+# Log file           : C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim/simulate.log
+# Journal file       : C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : DESKTOP-DHK881S
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+# CPU Frequency      : 2995 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12612 MB
+# Swap memory        : 9790 MB
+# Total Virtual      : 22403 MB
+# Available Virtual  : 9348 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_bist_behav/xsim_script.tcl
+# xsim {tb_bist_behav} -autoloadwcfg -tclbatch {tb_bist.tcl} -key {Behavioral:sim_1:Functional:tb_bist}
+Time resolution is 1 ps
+source tb_bist.tcl
+## set curr_wave [current_wave_config]
+## if { [string length $curr_wave] == 0 } {
+##   if { [llength [get_objects]] > 0} {
+##     add_wave /
+##     set_property needs_save false [current_wave_config]
+##   } else {
+##      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+##   }
+## }
+## run all
+=================================================================
+  BIST / DFT PROJECT - 4-bit ALU stuck-at fault coverage run
+=================================================================
+
+[GOLDEN]   BIST complete.  Golden MISR signature = 0xf657
+  Fault 01:              A[0] SA          0  ->  sig=0x5257  DETECTED
+  Fault 02:              A[0] SA          1  ->  sig=0xe544  DETECTED
+  Fault 03:              A[1] SA          0  ->  sig=0x5251  DETECTED
+  Fault 04:              A[1] SA          1  ->  sig=0xe5c7  DETECTED
+  Fault 05:              A[2] SA          0  ->  sig=0xd253  DETECTED
+  Fault 06:              A[2] SA          1  ->  sig=0xa587  DETECTED
+  Fault 07:              A[3] SA          0  ->  sig=0x631f  DETECTED
+  Fault 08:              A[3] SA          1  ->  sig=0x5f27  DETECTED
+  Fault 09:              B[0] SA          0  ->  sig=0x3636  DETECTED
+  Fault 10:              B[0] SA          1  ->  sig=0xe547  DETECTED
+  Fault 11:              B[1] SA          0  ->  sig=0xb631  DETECTED
+  Fault 12:              B[1] SA          1  ->  sig=0xe5c7  DETECTED
+  Fault 13:              B[2] SA          0  ->  sig=0x3633  DETECTED
+  Fault 14:              B[2] SA          1  ->  sig=0x2507  DETECTED
+  Fault 15:              B[3] SA          0  ->  sig=0x247f  DETECTED
+  Fault 16:              B[3] SA          1  ->  sig=0x17e7  DETECTED
+  Fault 17:         result[0] SA          0  ->  sig=0x9ab8  DETECTED
+  Fault 18:         result[0] SA          1  ->  sig=0xe547  DETECTED
+  Fault 19:         result[1] SA          0  ->  sig=0x9abb  DETECTED
+  Fault 20:         result[1] SA          1  ->  sig=0xe545  DETECTED
+  Fault 21:         result[2] SA          0  ->  sig=0x1abb  DETECTED
+  Fault 22:         result[2] SA          1  ->  sig=0xe547  DETECTED
+  Fault 23:         result[3] SA          0  ->  sig=0x7dff  DETECTED
+  Fault 24:         result[3] SA          1  ->  sig=0xfdc7  DETECTED
+  Fault 25:             carry SA          0  ->  sig=0xe747  DETECTED
+  Fault 26:             carry SA          1  ->  sig=0x18b7  DETECTED
+  Fault 27:              zero SA          0  ->  sig=0xf657  missed  
+  Fault 28:              zero SA          1  ->  sig=0x89b7  DETECTED
+  Fault 29:          negative SA          0  ->  sig=0x1117  DETECTED
+  Fault 30:          negative SA          1  ->  sig=0xeed7  DETECTED
+  Fault 31:                c0 SA          0  ->  sig=0xf657  missed  
+  Fault 32:                c0 SA          1  ->  sig=0x7655  DETECTED
+  Fault 33:                c1 SA          0  ->  sig=0xf653  DETECTED
+  Fault 34:                c1 SA          1  ->  sig=0x76d7  DETECTED
+  Fault 35:                c2 SA          0  ->  sig=0x761f  DETECTED
+  Fault 36:                c2 SA          1  ->  sig=0x3e97  DETECTED
+  Fault 37:            s0_add SA          0  ->  sig=0x7656  DETECTED
+  Fault 38:            s0_add SA          1  ->  sig=0xf657  missed  
+  Fault 39:            s1_add SA          0  ->  sig=0x7657  DETECTED
+  Fault 40:            s1_add SA          1  ->  sig=0xf655  DETECTED
+  Fault 41:            s2_add SA          0  ->  sig=0xf653  DETECTED
+  Fault 42:            s2_add SA          1  ->  sig=0xf657  missed  
+  Fault 43:            s3_add SA          0  ->  sig=0xf61f  DETECTED
+  Fault 44:            s3_add SA          1  ->  sig=0xf657  missed  
+  Fault 45:         op_reg[0] SA          0  ->  sig=0xabc9  DETECTED
+  Fault 46:         op_reg[0] SA          1  ->  sig=0x8cc4  DETECTED
+  Fault 47:         op_reg[1] SA          0  ->  sig=0xabc9  DETECTED
+  Fault 48:         op_reg[1] SA          1  ->  sig=0x5554  DETECTED
+
+=================================================================
+  FAULT COVERAGE REPORT
+=================================================================
+  Total faults injected (single stuck-at, 24 nodes x 2) = 48
+  Detected by BIST   = 43
+  Missed / untestable= 5
+  Fault coverage     = 89.58 %
+=================================================================
+  RESULT:  BIST engine detected 43 of 48 faults.
+$finish called at time : 34786 ns : File "C:/Users/User/Downloads/Verilog_Design_for_Testability/sim/tb_bist.v" Line 215
+xsim% INFO: [Common 17-206] Exiting xsim at Tue Jun  2 21:37:32 2026...

@@ -1,0 +1,13 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/alu_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/bist_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bist_top
+INFO: [VRFC 10-311] analyzing module fi_fa
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/lfsr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lfsr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/misr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module misr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/User/Downloads/Verilog_Design_for_Testability/sim/tb_bist.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_bist
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

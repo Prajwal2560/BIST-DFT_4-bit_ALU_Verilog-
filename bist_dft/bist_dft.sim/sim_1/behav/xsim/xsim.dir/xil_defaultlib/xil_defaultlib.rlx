@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/alu_4bit.v,1780328777,verilog,,C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/bist_top.v,,alu_4bit,,,../../../../../../../../../AMDDesignTools/vlsi/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/bist_top.v,1780416320,verilog,,C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/lfsr.v,,bist_top;fi_fa,,,../../../../../../../../../AMDDesignTools/vlsi/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/lfsr.v,1780320747,verilog,,C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/misr.v,,lfsr,,,../../../../../../../../../AMDDesignTools/vlsi/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/User/Downloads/Verilog_Design_for_Testability/rtl/misr.v,1780320762,verilog,,C:/Users/User/Downloads/Verilog_Design_for_Testability/sim/tb_bist.v,,misr,,,../../../../../../../../../AMDDesignTools/vlsi/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/User/Downloads/Verilog_Design_for_Testability/sim/tb_bist.v,1780336723,verilog,,,,tb_bist,,,../../../../../../../../../AMDDesignTools/vlsi/2025.2/Vivado/data/rsb/busdef,,,,,

@@ -1,0 +1,65 @@
+Time resolution is 1 ps
+=================================================================
+  BIST / DFT PROJECT - 4-bit ALU stuck-at fault coverage run
+=================================================================
+
+[GOLDEN]   BIST complete.  Golden MISR signature = 0xf657
+  Fault 01:              A[0] SA          0  ->  sig=0x5257  DETECTED
+  Fault 02:              A[0] SA          1  ->  sig=0xe544  DETECTED
+  Fault 03:              A[1] SA          0  ->  sig=0x5251  DETECTED
+  Fault 04:              A[1] SA          1  ->  sig=0xe5c7  DETECTED
+  Fault 05:              A[2] SA          0  ->  sig=0xd253  DETECTED
+  Fault 06:              A[2] SA          1  ->  sig=0xa587  DETECTED
+  Fault 07:              A[3] SA          0  ->  sig=0x631f  DETECTED
+  Fault 08:              A[3] SA          1  ->  sig=0x5f27  DETECTED
+  Fault 09:              B[0] SA          0  ->  sig=0x3636  DETECTED
+  Fault 10:              B[0] SA          1  ->  sig=0xe547  DETECTED
+  Fault 11:              B[1] SA          0  ->  sig=0xb631  DETECTED
+  Fault 12:              B[1] SA          1  ->  sig=0xe5c7  DETECTED
+  Fault 13:              B[2] SA          0  ->  sig=0x3633  DETECTED
+  Fault 14:              B[2] SA          1  ->  sig=0x2507  DETECTED
+  Fault 15:              B[3] SA          0  ->  sig=0x247f  DETECTED
+  Fault 16:              B[3] SA          1  ->  sig=0x17e7  DETECTED
+  Fault 17:         result[0] SA          0  ->  sig=0x9ab8  DETECTED
+  Fault 18:         result[0] SA          1  ->  sig=0xe547  DETECTED
+  Fault 19:         result[1] SA          0  ->  sig=0x9abb  DETECTED
+  Fault 20:         result[1] SA          1  ->  sig=0xe545  DETECTED
+  Fault 21:         result[2] SA          0  ->  sig=0x1abb  DETECTED
+  Fault 22:         result[2] SA          1  ->  sig=0xe547  DETECTED
+  Fault 23:         result[3] SA          0  ->  sig=0x7dff  DETECTED
+  Fault 24:         result[3] SA          1  ->  sig=0xfdc7  DETECTED
+  Fault 25:             carry SA          0  ->  sig=0xe747  DETECTED
+  Fault 26:             carry SA          1  ->  sig=0x18b7  DETECTED
+  Fault 27:              zero SA          0  ->  sig=0xf657  missed  
+  Fault 28:              zero SA          1  ->  sig=0x89b7  DETECTED
+  Fault 29:          negative SA          0  ->  sig=0x1117  DETECTED
+  Fault 30:          negative SA          1  ->  sig=0xeed7  DETECTED
+  Fault 31:                c0 SA          0  ->  sig=0xX657  DETECTED
+  Fault 32:                c0 SA          1  ->  sig=0xX65X  DETECTED
+  Fault 33:                c1 SA          0  ->  sig=0xX65X  DETECTED
+  Fault 34:                c1 SA          1  ->  sig=0xX6X7  DETECTED
+  Fault 35:                c2 SA          0  ->  sig=0xX6XX  DETECTED
+  Fault 36:                c2 SA          1  ->  sig=0xXXX7  DETECTED
+  Fault 37:            s0_add SA          0  ->  sig=0xX65X  DETECTED
+  Fault 38:            s0_add SA          1  ->  sig=0xX657  DETECTED
+  Fault 39:            s1_add SA          0  ->  sig=0xX657  DETECTED
+  Fault 40:            s1_add SA          1  ->  sig=0xX65X  DETECTED
+  Fault 41:            s2_add SA          0  ->  sig=0xX65X  DETECTED
+  Fault 42:            s2_add SA          1  ->  sig=0xX657  DETECTED
+  Fault 43:            s3_add SA          0  ->  sig=0xX6XX  DETECTED
+  Fault 44:            s3_add SA          1  ->  sig=0xX657  DETECTED
+  Fault 45:         op_reg[0] SA          0  ->  sig=0xabc9  DETECTED
+  Fault 46:         op_reg[0] SA          1  ->  sig=0x8cc4  DETECTED
+  Fault 47:         op_reg[1] SA          0  ->  sig=0xabc9  DETECTED
+  Fault 48:         op_reg[1] SA          1  ->  sig=0x5554  DETECTED
+
+=================================================================
+  FAULT COVERAGE REPORT
+=================================================================
+  Total faults injected (single stuck-at, 24 nodes x 2) = 48
+  Detected by BIST   = 47
+  Missed / untestable= 1
+  Fault coverage     = 97.92 %
+=================================================================
+  RESULT:  BIST engine detected 47 of 48 faults.
+$finish called at time : 34786 ns : File "C:/Users/User/Downloads/Verilog_Design_for_Testability/sim/tb_bist.v" Line 215

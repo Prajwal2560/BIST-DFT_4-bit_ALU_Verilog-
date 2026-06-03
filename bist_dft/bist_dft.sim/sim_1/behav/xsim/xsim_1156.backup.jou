@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Jun  2 21:36:49 2026
+# Process ID         : 1156
+# Current directory  : C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -log simulate.log -mode tcl -source {xsim.dir/tb_bist_behav/xsim_script.tcl}
+# Log file           : C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim/simulate.log
+# Journal file       : C:/Users/User/Downloads/Verilog_Design_for_Testability/bist_dft/bist_dft.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : DESKTOP-DHK881S
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+# CPU Frequency      : 2995 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12612 MB
+# Swap memory        : 9790 MB
+# Total Virtual      : 22403 MB
+# Available Virtual  : 9576 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_bist_behav/xsim_script.tcl
+source tb_bist.tcl
